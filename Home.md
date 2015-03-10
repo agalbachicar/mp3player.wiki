@@ -21,4 +21,8 @@ En la sección [hardware](https://github.com/agalbachicar/mp3player/wiki/Hardwar
 
 ## Firmware
 
+En cuanto al [firmware](https://github.com/agalbachicar/mp3player/wiki/Firmware), se utilizó el stick del  [LPC1769](http://www.nxp.com/demoboard/OM13000.html). El microcontrolador posee una vasta gama de periféricos que son propicias para este desarrollo. Se utilizó el entorno de desarrollo [LPCXpresso](http://www.lpcware.com/lpcxpresso) y se programó en C. Por otro lado, se utilizaron drivers provistos por ARM, NXP, librerías para el control de la SD con su file system y el sistema operativo de tiempo real FreeRTOS. En la sección específica se explicará de forma específica cada parte del código importante.
+
 ## Software
+
+El [software](https://github.com/agalbachicar/mp3player/wiki/Software) de este dispositivo consta de una servidor web del contenido musical que está escrito en Java, utilizando el framework [Java Play!](https://www.playframework.com/). Se desarrolló un servidor UDP, que se montó en el mismo servidor HTTP, que responde a las peticiones del dispositivo permitiendo así una rápida respuesta para el envío de las partes de las canciones que se envían.
