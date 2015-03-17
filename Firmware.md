@@ -34,7 +34,16 @@ La aplicación en sí está separada en archivos según su funcionalidad. Así s
 
 * [appApplication.h](https://github.com/agalbachicar/mp3player/blob/master/Firmware/Player_v1_0/src/app/inc/appApplication.h) y [appApplication.c](https://github.com/agalbachicar/mp3player/blob/master/Firmware/Player_v1_0/src/app/src/appApplication.c): son los archivos que contienen los tipos principales y manejan el flujo del programa principal. Gestiona las entradas, y el control del reproductor. Además envía los mensajes a la pantalla. En líneas generales controla la aplicación en cuestión.
 
-* 
+* [appHandler.h](https://github.com/agalbachicar/mp3player/blob/master/Firmware/Player_v1_0/src/app/inc/appHandler.h) y [appHandler.c](https://github.com/agalbachicar/mp3player/blob/master/Firmware/Player_v1_0/src/app/src/appHandler.c): no se utilizan y se pueden descartar. La función original es que se coloquen los eventos de la aplicación aquí.
+
+* [appConfigr.h](https://github.com/agalbachicar/mp3player/blob/master/Firmware/Player_v1_0/src/app/inc/appConfig.h): contiene las configuraciones generales de la aplicación, tamaño de buffers, etc.
+
+* [appInit.h](https://github.com/agalbachicar/mp3player/blob/master/Firmware/Player_v1_0/src/app/inc/appInit.h) y [appInit.c](https://github.com/agalbachicar/mp3player/blob/master/Firmware/Player_v1_0/src/app/src/appInit.c): se inicializan todas las APIs que se van a utilizar. Se toman todos los recursos.
+
+* [FreeRTOSConfig.h](https://github.com/agalbachicar/mp3player/blob/master/Firmware/Player_v1_0/src/app/inc/FreeRTOSConfig.h): configuración del sistema operativo FreeRTOS.
+
+* [main.c](https://github.com/agalbachicar/mp3player/blob/master/Firmware/Player_v1_0/src/app/src/main.c): es el archivo principal que llama a la inicializacion de todas las APIs y luego arranca el scheduler.
+ 
 ### Reproductor
 
 ### LCD
