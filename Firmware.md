@@ -30,6 +30,11 @@ Explicación de las APIs:
 
 ### Aplicación
 
+La aplicación en sí está separada en archivos según su funcionalidad. Así se tiene:
+
+* [appApplication.h](https://github.com/agalbachicar/mp3player/blob/master/Firmware/Player_v1_0/src/app/inc/appApplication.h) y [appApplication.c](https://github.com/agalbachicar/mp3player/blob/master/Firmware/Player_v1_0/src/app/src/appApplication.c): son los archivos que contienen los tipos principales y manejan el flujo del programa principal. Gestiona las entradas, y el control del reproductor. Además envía los mensajes a la pantalla. En líneas generales controla la aplicación en cuestión.
+
+* 
 ### Reproductor
 
 ### LCD
